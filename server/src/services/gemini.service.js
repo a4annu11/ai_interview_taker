@@ -36,9 +36,9 @@ export const evaluateAnswer = async (role, difficulty, question, answer) => {
     logger.error("Error in evaluateAnswer:", error);
     return {
       feedback: "We had trouble processing this evaluation, but please continue.",
-      technicalScore: 5,
-      communicationScore: 5,
-      confidenceScore: 5,
+      technicalScore: 50,
+      communicationScore: 50,
+      confidenceScore: 50,
       followUpQuestion: null
     };
   }
@@ -56,9 +56,9 @@ export const generateFinalReport = async (role, difficulty, transcript) => {
     logger.error("Error in generateFinalReport:", error);
     return {
       finalScore: 50,
-      technicalScore: 5,
-      communicationScore: 5,
-      confidenceScore: 5,
+      technicalScore: 50,
+      communicationScore: 50,
+      confidenceScore: 50,
       strengths: ["Attempted all questions"],
       weaknesses: ["Evaluation system error"],
       suggestions: ["Please try again later"]

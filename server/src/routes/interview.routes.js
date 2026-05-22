@@ -10,4 +10,6 @@ router.use(protect); // Require auth
 router.post("/start", checkCredits, startInterview);
 router.get("/:id", getInterviewDetails);
 
+
+
 export default router;
